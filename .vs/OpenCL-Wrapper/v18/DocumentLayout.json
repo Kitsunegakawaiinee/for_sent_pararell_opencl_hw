@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "W:\\University folder\\\u0E42\u0E17\\Pararell\\code\\OpenCL-Wrapper-master\\OpenCL-Wrapper-master\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0ED9A517-40B5-43E1-95F5-A78F6D72B1E5}|OpenCL-Wrapper.vcxproj|W:\\University folder\\\u0E42\u0E17\\Pararell\\code\\OpenCL-Wrapper-master\\OpenCL-Wrapper-master\\src\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0ED9A517-40B5-43E1-95F5-A78F6D72B1E5}|OpenCL-Wrapper.vcxproj|solutionrelative:src\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ED9A517-40B5-43E1-95F5-A78F6D72B1E5}|OpenCL-Wrapper.vcxproj|W:\\University folder\\\u0E42\u0E17\\Pararell\\code\\OpenCL-Wrapper-master\\OpenCL-Wrapper-master\\src\\kernel.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0ED9A517-40B5-43E1-95F5-A78F6D72B1E5}|OpenCL-Wrapper.vcxproj|solutionrelative:src\\kernel.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "kernel.cpp",
+              "DocumentMoniker": "W:\\University folder\\\u0E42\u0E17\\Pararell\\code\\OpenCL-Wrapper-master\\OpenCL-Wrapper-master\\src\\kernel.cpp",
+              "RelativeDocumentMoniker": "src\\kernel.cpp",
+              "ToolTip": "W:\\University folder\\\u0E42\u0E17\\Pararell\\code\\OpenCL-Wrapper-master\\OpenCL-Wrapper-master\\src\\kernel.cpp",
+              "RelativeToolTip": "src\\kernel.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-10T23:03:24.103Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.cpp",
+              "DocumentMoniker": "W:\\University folder\\\u0E42\u0E17\\Pararell\\code\\OpenCL-Wrapper-master\\OpenCL-Wrapper-master\\src\\main.cpp",
+              "RelativeDocumentMoniker": "src\\main.cpp",
+              "ToolTip": "W:\\University folder\\\u0E42\u0E17\\Pararell\\code\\OpenCL-Wrapper-master\\OpenCL-Wrapper-master\\src\\main.cpp",
+              "RelativeToolTip": "src\\main.cpp",
+              "ViewState": "AgIAANEAAAAAAAAAAAAYwOgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-10T21:53:46.166Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
